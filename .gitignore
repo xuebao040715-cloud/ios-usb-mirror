@@ -1,0 +1,22 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Third-party downloaded binaries & IPA packages
+wda_files/
+*.ipa
+*.exe
+*.msi
+*.cab
+*.zip
+
+# Logs, screenshots & OS junk
+*.log
+*.png
+*.jpg
+.DS_Store
+Thumbs.db
